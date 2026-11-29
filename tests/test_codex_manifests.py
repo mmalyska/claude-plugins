@@ -63,6 +63,7 @@ FROZEN_T01_SKILLS = {'agent-toolkit:autonomous-agent-harness': 'plugins/agent-to
  'development-lifecycle:doc-updater': 'plugins/development-lifecycle/skills/doc-updater/SKILL.md',
  'development-lifecycle:docs-lookup': 'plugins/development-lifecycle/skills/docs-lookup/SKILL.md',
  'development-lifecycle:e2e-testing': 'plugins/development-lifecycle/skills/e2e-testing/SKILL.md',
+ 'development-lifecycle:hermes-plan': 'plugins/development-lifecycle/skills/hermes-plan/SKILL.md',
  'development-lifecycle:learn-eval': 'plugins/development-lifecycle/skills/learn-eval/SKILL.md',
  'development-lifecycle:review': 'plugins/development-lifecycle/skills/review/SKILL.md',
  'development-lifecycle:ship': 'plugins/development-lifecycle/skills/ship/SKILL.md',
@@ -315,7 +316,7 @@ class SharedPluginTest(unittest.TestCase):
             for path in plugin.glob('skills/*/SKILL.md'):
                 fields, _ = frontmatter(path)
                 actual[f"{plugin.name}:{fields['name']}"] = str(path.relative_to(ROOT))
-        self.assertEqual(len(FROZEN_T01_SKILLS), 70)
+        self.assertEqual(len(FROZEN_T01_SKILLS), 71)
         self.assertEqual(actual, FROZEN_T01_SKILLS)
 
     def test_t01_wrapper_set_links_and_descriptions_are_preserved(self):

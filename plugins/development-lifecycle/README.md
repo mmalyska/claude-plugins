@@ -29,6 +29,7 @@ Codex invoke the same skill names, for example `$development-lifecycle:spec`, `$
 | Skill | Purpose |
 | --- | --- |
 | `spec` | Repository-grounded requirements and design with acceptance criteria |
+| `hermes-plan` | Shape a spec, plan and tasks so the owner's Hermes agent can run them task by task |
 | `test` | Profile-sized verification, with selected TDD/reproducer modes and project gates |
 | `review` | Correctness, readability, architecture, security, performance |
 | `code-review` | Local changes or a GitHub PR; external review actions follow user authorization |
