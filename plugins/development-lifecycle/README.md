@@ -30,6 +30,7 @@ Codex invoke the same skill names, for example `$development-lifecycle:spec`, `$
 | --- | --- |
 | `spec` | Repository-grounded requirements and design with acceptance criteria |
 | `hermes-plan` | Shape a spec, plan and tasks so the owner's Hermes agent can run them task by task |
+| `work-state` | Keep the branch's state file current, committed and pushed, so a fresh agent can continue from git |
 | `test` | Profile-sized verification, with selected TDD/reproducer modes and project gates |
 | `review` | Correctness, readability, architecture, security, performance |
 | `code-review` | Local changes or a GitHub PR; external review actions follow user authorization |
