@@ -57,7 +57,8 @@ At each milestone, update the file, commit it with the work, and push the branch
 ## Pushing
 
 The owner allows agents to push **their own work branch** to keep its state safe: never the default branch, never a
-force push, and no PR, merge or other delivery without the owner's word. A repository's own rules still win. Where
+force push. PRs may be opened without asking only for work in a plan the owner approved; merges and other delivery need
+the owner's word. A repository's own rules still win. Where
 they require the owner's word for every push, commit the state, say in your reply that it is committed but not
 pushed, and ask once. An unpushed state file is lost with the machine's volume and never reaches another machine.
 
